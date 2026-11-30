@@ -48,7 +48,7 @@ interface HealthStatus {
                 style="max-height: 54px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.12);"
               />
             </div>
-            <h1 class="hero-title">{{ headlineText(cfg.appName) }}</h1>
+            <h1 class="hero-title hero-title-renaissance">{{ headlineText(cfg.appName) }}</h1>
             <p class="hero-subtitle">{{ subheadlineText }}</p>
             <p class="muted" style="margin: 0 0 12px;">{{ primaryGoalText }}</p>
             <p *ngIf="heroCalloutText" style="margin: 0 0 16px; padding: 10px 14px; border-radius: 10px; background: rgba(255,255,255,0.06); border-left: 3px solid var(--accent); color: var(--text); font-size: 14px;">
@@ -266,7 +266,7 @@ export class LandingComponent implements OnInit {
       : [];
 
   headlineText(appName: string): string {
-    if (TEMPLATE_CONFIG.headline && !TEMPLATE_CONFIG.headline.includes('northstar')) {
+    if (TEMPLATE_CONFIG.headline && !TEMPLATE_CONFIG.headline.startsWith('__')) {
       return TEMPLATE_CONFIG.headline;
     }
     return `northstar — Member & Developer Portal`.replace(/northstar/g, appName);

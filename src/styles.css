@@ -311,6 +311,14 @@ body {
   color: var(--text);
 }
 
+.hero-title-renaissance {
+  font-family: 'EB Garamond', Garamond, 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
+  font-size: clamp(32px, 4.4vw, 44px);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1.15;
+}
+
 .hero-subtitle {
   font-size: 16.5px;
   color: var(--muted);

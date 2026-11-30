@@ -175,7 +175,7 @@ export class OrgConfigService {
             templateId: TEMPLATE_CONFIG.templateId || 'default',
             themePalette: templateTheme,
             headline:
-              TEMPLATE_CONFIG.headline && !TEMPLATE_CONFIG.headline.includes('northstar')
+              TEMPLATE_CONFIG.headline && !TEMPLATE_CONFIG.headline.startsWith('__')
                 ? TEMPLATE_CONFIG.headline
                 : undefined,
             subheadline:

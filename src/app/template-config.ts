@@ -57,7 +57,7 @@ export const TEMPLATE_CONFIG: BookinsTemplateAppConfig = {
   "archetypeLabel": "Standard PermSet Member Portal (Default MEAN + Nginx)",
   "templateId": "default",
   "themePalette": "emerald_commerce",
-  "headline": "northstar digital is the best",
+  "headline": "Northstar digital is the leader",
   "subheadline": "test",
   "primaryGoal": "to build a consulting practice on",
   "keyFeatures": [
